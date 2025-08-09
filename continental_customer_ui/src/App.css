@@ -188,6 +188,9 @@ body {
 .transition-transform {
   transition: transform 0.3s ease;
 }
+.hero-section {
+  height: 70vh;
+}
 
 /* ----------------- */
 /* Navbar styles */
